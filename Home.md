@@ -14,16 +14,19 @@ Markdown [Tutorial](https://www.markdowntutorial.com/)
 
 Softwareudviklingsmodel
 
-vandfaldsmodellen
-Agile
-Agile
+* vandfaldsmodellen
+* Agile
+* Agile
+
+
 User story
 
-App Startes
-Bruger vælger 1, 2, eller 3
-ny skærmbillede dukker op hvor bruger skal vælge en specifikt fag, lærer, eller elev (afhænger af hvilket nummer du har valgt)
-brugeren vælger mellem forskellige fag, hvis du valgte nummer 1, forskellige lærere, hvis du valgte nummer 2, og forskellige elever, hvis du valgte 3
-Søgresultat udskrives.
+* App Startes
+* Bruger vælger 1, 2, eller 3
+* ny skærmbillede dukker op hvor bruger skal vælge en specifikt fag, lærer, eller elev (afhænger af hvilket nummer du har valgt)
+* brugeren vælger mellem forskellige fag, hvis du valgte nummer 1, forskellige lærere, hvis du valgte nummer 2, og forskellige elever, hvis du valgte 3
+* Søgresultat udskrives.
+
 Semi Prototype
 
 https://www.figma.com/file/EGvf7fqmCiQK2as2bE0jjD/Wireframe?node-id=0%3A1&t=PX0MQqA60irhwNna-1
