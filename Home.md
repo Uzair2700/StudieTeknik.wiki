@@ -11,3 +11,19 @@ Markdown [Tutorial](https://www.markdowntutorial.com/)
 * [Paragraphs](https://user-images.githubusercontent.com/124872609/217764537-2247575c-13a5-4393-9334-5ab4ee74bc05.png)
 
 [My board](https://github.com/users/Uzair2700/projects/1/views/1)
+
+Softwareudviklingsmodel
+
+vandfaldsmodellen
+Agile
+Agile
+User story
+
+App Startes
+Bruger vælger 1, 2, eller 3
+ny skærmbillede dukker op hvor bruger skal vælge en specifikt fag, lærer, eller elev (afhænger af hvilket nummer du har valgt)
+brugeren vælger mellem forskellige fag, hvis du valgte nummer 1, forskellige lærere, hvis du valgte nummer 2, og forskellige elever, hvis du valgte 3
+Søgresultat udskrives.
+Semi Prototype
+
+https://www.figma.com/file/EGvf7fqmCiQK2as2bE0jjD/Wireframe?node-id=0%3A1&t=PX0MQqA60irhwNna-1
